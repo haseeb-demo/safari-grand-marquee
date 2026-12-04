@@ -1,0 +1,9 @@
+# /Safari Grand Marquee/
+
+Canonical Origin: https://haseeb-demo.github.io/safari-grand-marquee
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/safari-grand-marquee/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/safari-grand-marquee/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/safari-grand-marquee/robots.txt): Crawler rules and permissions.
